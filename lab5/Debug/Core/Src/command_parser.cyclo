@@ -1,0 +1,6 @@
+../Core/Src/command_parser.c:40:6:command_parser_init	1
+../Core/Src/command_parser.c:52:13:reset_parser_state	1
+../Core/Src/command_parser.c:62:13:parse_command	3
+../Core/Src/command_parser.c:83:6:command_parser_process_buffer	8
+../Core/Src/command_parser.c:122:6:command_parser_fsm	1
+../Core/Src/command_parser.c:132:6:command_parser_clear_flag	1

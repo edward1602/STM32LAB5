@@ -1,0 +1,6 @@
+../Core/Src/uart_communication.c:43:6:uart_communication_init	16	static
+../Core/Src/uart_communication.c:55:13:send_adc_response	16	static
+../Core/Src/uart_communication.c:67:13:handle_timeout	16	static
+../Core/Src/uart_communication.c:80:6:uart_communication_fsm	8	static
+../Core/Src/uart_communication.c:119:6:uart_communication_reset	4	static
+../Core/Src/uart_communication.c:128:14:uart_communication_get_state	4	static
